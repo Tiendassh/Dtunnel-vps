@@ -1,0 +1,8 @@
+{
+  "name": "Dtunnel VPS & HWID Admin Panel",
+  "description": "Panel de administración para túneles Dtunnel, gestión de usuarios, bloqueo de dispositivos mediante HWID, simulador de consola VPS, script de instalación y bot de Telegram interactivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
